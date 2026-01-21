@@ -1,0 +1,6 @@
+/home/kk/my_git_project/linux_camera_app/build/CMakeFiles/rebuild_cache.dir
+/home/kk/my_git_project/linux_camera_app/build/CMakeFiles/edit_cache.dir
+/home/kk/my_git_project/linux_camera_app/build/CMakeFiles/linux-camera-app.dir
+/home/kk/my_git_project/linux_camera_app/build/src/CMakeFiles/rebuild_cache.dir
+/home/kk/my_git_project/linux_camera_app/build/src/CMakeFiles/edit_cache.dir
+/home/kk/my_git_project/linux_camera_app/build/src/CMakeFiles/camera_modules.dir
